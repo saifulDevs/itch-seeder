@@ -1,0 +1,6 @@
+mongo:
+  user: admin
+  pass: admin123
+  host: localhost
+  port: 27017
+  db: trading_prod
